@@ -1,4 +1,3 @@
-> 🇫🇷 [Version française](README.md)
 
 # STM32 Nucleo-F446RE Music Synthesizer (`libopencm3`)
 
